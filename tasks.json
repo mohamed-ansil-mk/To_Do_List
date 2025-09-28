@@ -1,0 +1,14 @@
+[
+    {
+        "title": "car wash",
+        "done": true
+    },
+    {
+        "title": "buy groceries",
+        "done": false
+    },
+    {
+        "title": "workout",
+        "done": true
+    }
+]
